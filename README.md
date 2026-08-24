@@ -148,28 +148,3 @@ Software Developer 🚀
 <p align="left"> <a href="https://github.com/venky2805"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a> <a href="https://www.linkedin.com/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> </p>
 💡 Developer Philosophy
 
-"Build. Learn. Improve. Repeat."
-
-I believe the best way to learn technology is by building real projects
-and continuously improving them.
-
-⭐ If you find my projects useful, consider giving them a star!
-<img width="880" height="192" alt="image" src="https://github.com/user-attachments/assets/154fa3cd-0fa6-40a8-8928-e9a39d136c9f" />
-
-
-
-### One important change
-
-Your GitHub username from our previous work is **`venky2805`**. If that is still your username, the code above is ready to use.
-
-For a **more unique and professional profile**, I would actually recommend making it a little more personalized with:
-
-- your **real project screenshots**
-- your **LinkedIn**
-- your **portfolio**
-- your **certifications**
-- a **Featured Projects** section with live/demo links
-- a **currently learning** section
-- pinned repositories
-
-If you want, I can also :contentReference[oaicite:0]{index=0}, with a modern developer banner, animated typing section, skill cards, project cards, certifications, GitHub stats, and your actual project details.
