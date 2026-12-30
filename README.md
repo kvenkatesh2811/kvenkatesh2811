@@ -1,6 +1,6 @@
  I'm Venkatesh Kenchugundu
 
-### 💻 Frontend Developer | Full-Stack Developer | CSE Student
+### 💻 MERN Stack Developer | Full-Stack Developer | CSE Student
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=venky2805&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
