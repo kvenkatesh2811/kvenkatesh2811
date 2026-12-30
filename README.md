@@ -17,7 +17,7 @@ I enjoy turning ideas into real-world applications using **React, JavaScript,
 Node.js, Express.js and MongoDB**.
 
 - 🎓 B.Tech CSE | Final Year
-- 💻 Focused on **Frontend & Full-Stack Development**
+- 💻 Focused on **MERN Stack & Full-Stack Development**
 - 🌱 Currently improving my **DSA & Java** skills
 - 🔨 Building real-world web applications
 - 📚 Interested in learning new technologies
